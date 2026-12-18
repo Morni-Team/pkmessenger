@@ -14,7 +14,7 @@
     "@capawesome-team/capacitor-file-opener": "8.0.5"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.5.3"
+    "@capacitor/cli": "8.7.1"
   },
   "overrides": {
     "uuid": "11.1.1"
